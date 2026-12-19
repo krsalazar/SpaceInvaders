@@ -1,0 +1,6 @@
+# Entorno virtual
+venv/
+
+# Sistema operativo (Mac) y editor
+.DS_Store
+.vscode/
